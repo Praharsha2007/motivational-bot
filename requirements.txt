@@ -1,1 +1,6 @@
+python-telegram-bot==21.4
+requests==2.31.0
+schedule==1.2.1         # For advanced daily scheduling (if used)
+python-dotenv==1.0.1
+
 
